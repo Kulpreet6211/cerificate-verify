@@ -1,0 +1,44 @@
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+sqlalchemy[asyncio]==2.0.23
+alembic==1.12.1
+
+# Authentication
+PyJWT==2.8.0
+cryptography==41.0.7
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# OCR and Image Processing
+opencv-python==4.8.1.78
+pytesseract==0.3.10
+Pillow==10.1.0
+PyMuPDF==1.23.8
+numpy==1.24.3
+
+# Data validation and serialization
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# CORS and security
+fastapi-cors==0.0.6
+
+
+# Logging and monitoring
+structlog==23.2.0
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Additional utilities
+requests==2.31.0
+aiofiles==23.2.1
